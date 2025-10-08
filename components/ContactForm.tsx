@@ -22,7 +22,7 @@ export default function ContactForm() {
   ];
 
   const onSubmit = (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault(); // no-op for now
+    e.preventDefault();
   };
 
   return (
