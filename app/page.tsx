@@ -2,10 +2,14 @@ import Image from "next/image";
 
 export default function HomePage() {
   return (
-    <section>
-      <div className="grid items-center md:grid-cols-2 gap-12 md:gap-20">
-        <div className="justify-self-center">
-          <div className="relative size-[320px] md:size-[520px] rounded-full overflow-hidden shadow-xl ring-1 ring-slate-200/70 dark:ring-white/10">
+    <section className="min-h-[calc(100dvh-250px)] flex items-center">
+
+      <div className="container">
+        <div className="grid items-center md:grid-cols-2 md:justify-items-center gap-12 md:gap-20">
+          {/* LEFT: photo column with fixed width at md+ */}
+          <div className="justify-self-center md:w-[420px]">
+            <div className="relative size-[260px] md:size-[420px] rounded-full overflow-hidden shadow-xl ring-1 ring-slate-200/70 dark:ring-white/10 md:translate-x-4">
+
 
           {/* Light-mode image */}
           <Image
@@ -13,7 +17,7 @@ export default function HomePage() {
             alt="Julio Lemos"
             fill
             priority
-            sizes="(min-width: 768px) 520px, 320px"
+            sizes="(min-width: 768px) 420px, 260px"
             quality={90}
             className="
               block dark:hidden
@@ -27,7 +31,7 @@ export default function HomePage() {
             src="/assets/foto.png"
             alt="Julio Lemos"
             fill
-            sizes="(min-width: 768px) 520px, 320px"
+            sizes="(min-width: 768px) 420px, 260px"
             quality={90}
             className="
               hidden dark:block
@@ -38,7 +42,8 @@ export default function HomePage() {
         </div>
         </div>
 
-        <div className="flex flex-col items-center text-center">
+        <div className="flex flex-col items-center text-center md:w-[420px] md:justify-self-center">
+
           <p className="font-display text-slate-500 dark:text-slate-400 text-xl md:text-2xl">
             Hello, I&apos;m
           </p>
@@ -78,6 +83,7 @@ export default function HomePage() {
           </div>
         </div>
       </div>
+    </div>
     </section>
   );
 }

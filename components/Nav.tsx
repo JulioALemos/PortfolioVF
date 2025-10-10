@@ -97,11 +97,13 @@ export default function Nav() {
       {/* Mobile drawer */}
       {open && (
         <>
-          <div className="fixed inset-0 bg-black/40 md:hidden" onClick={() => setOpen(false)} />
+          <div className="fixed inset-0 bg-black/40 md:hidden z-50" 
+          onClick={() => setOpen(false)} />
+
           <div
             ref={panelRef}
             className="fixed right-0 top-0 h-full w-72 bg-white dark:bg-gray-950 shadow-2xl p-6 flex flex-col md:hidden
-                       border-l border-gray-200 dark:border-gray-800"
+                       border-l border-gray-200 dark:border-gray-800 z-50"
             role="dialog"
             aria-modal="true"
             aria-label="Site navigation"

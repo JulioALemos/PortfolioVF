@@ -53,12 +53,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       >
         <Providers>
 
-          {/* Header (fixed 64px) */}
-          <header className="h-[64px] border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 overflow-hidden">
+          <header className="h-[64px] border-b border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-950 overflow-hidden relative z-40">
             <div className="container h-full flex items-center">
               <Nav />
             </div>
           </header>
+
 
           <main
               id="content"
