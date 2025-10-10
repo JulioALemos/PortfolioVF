@@ -1,8 +1,8 @@
 export default function ProjectsPage() {
   const cards = [
-    { title: "Project One", img: "/assets/project1.jpg", code: "#", live: "#" },
-    { title: "Project Two", img: "/assets/project2.jpg", code: "#", live: "#" },
-    { title: "Project Three", img: "/assets/project3.jpg", live: "#" },
+    { title: "Project One", img: "/assets/project1.png", code: "#", live: "#" },
+    { title: "Project Two", img: "/assets/project2.png", code: "#", live: "#" },
+    { title: "Project Three", img: "/assets/project3.png", live: "#" },
   ];
 
   return (

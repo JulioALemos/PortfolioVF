@@ -8,14 +8,13 @@ export default function AboutPage() {
         About Me
       </h1>
 
-      <div className="mt-12 md:mt-16 grid gap-8 md:gap-12 md:grid-cols-2">
+      <div className="mt-8 md:mt-10 grid gap-6 md:gap-8 md:grid-cols-2">
         <div className="flex flex-col gap-6">
           <article
-            className="rounded-[1.5rem] border border-gray-200 dark:border-gray-800
-                       bg-white dark:bg-gray-900 p-6 text-center shadow-sm
-                       min-h-[180px] flex flex-col items-center justify-center"
-          >
-            <div className="text-xl md:text-2xl">🏅</div>
+            className="rounded-[1.5rem] border border-slate-200 dark:border-gray-800
+            bg-slate-50 dark:bg-gray-800 p-3 md:p-4 text-center shadow-sm
+            h-[112px] overflow-hidden flex flex-col items-center justify-center"
+            >
             <h3 className="mt-2 font-display text-lg font-semibold">Experience</h3>
             <p className="text-slate-600 dark:text-slate-300 text-xs mt-1">
               1.5+ years <br /> Software Engineering
@@ -33,17 +32,18 @@ export default function AboutPage() {
         </div>
 
         <div className="flex flex-col gap-6">
-          <article
-            className="rounded-[1.5rem] border border-gray-200 dark:border-gray-800
-                       bg-white dark:bg-gray-900 p-6 text-center shadow-sm
-                       min-h-[180px] flex flex-col items-center justify-center"
-          >
-            <div className="text-xl md:text-2xl">🎓</div>
-            <h3 className="mt-2 font-display text-lg font-semibold">Education</h3>
-            <p className="text-slate-600 dark:text-slate-300 text-xs mt-1">
+            <article
+              className="rounded-[1.5rem] border border-slate-200 dark:border-gray-800
+              bg-slate-50 dark:bg-gray-800 p-3 md:p-4 text-center shadow-sm
+              h-[112px] overflow-hidden flex flex-col items-center justify-center"
+
+              >
+              <h3 className="mt-2 font-display text-lg font-semibold">Education</h3>
+
+              <p className="text-slate-600 dark:text-slate-300 text-xs mt-1">
               B.Sc. Software Engineering <br /> B.As. Accounting <br /> JD, UFU (Brazil)
-            </p>
-          </article>
+              </p>
+            </article>
 
           <div className="max-w-[820px] space-y-5 font-display text-slate-700 dark:text-slate-300 text-[15px] md:text-[16px] leading-8">
             <p>

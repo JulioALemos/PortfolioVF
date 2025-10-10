@@ -47,10 +47,11 @@ export default function HomePage() {
           <p className="font-display text-slate-500 dark:text-slate-400 text-xl md:text-2xl">
             Hello, I&apos;m
           </p>
-          <h1 className="font-display font-extrabold leading-tight text-5xl md:text-7xl">
+          <h1 className="font-display font-extrabold text-5xl md:text-7xl dark:text-slate-300">
             Julio Lemos
           </h1>
-          <p className="mt-3 font-display font-semibold text-2xl md:text-[28px] text-neutral-500 dark:text-slate-300">
+
+          <p className="mt-3 font-display font-semibold text-2xl md:text-[28px] text-neutral-500 dark:text-slate-400">
             Software Engineer &amp; Accountant
           </p>
 
@@ -62,7 +63,7 @@ export default function HomePage() {
               rel="noopener noreferrer"
               className="inline-flex items-center rounded-full
                          bg-emerald-50/30 dark:bg-emerald-400/10
-                         text-emerald-800/90 dark:text-emerald-300
+                         text-emerald-800/90 dark:text-emerald-200
                          border border-emerald-100 dark:border-emerald-500/20
                          px-6 py-2.5 text-sm md:text-base font-bold shadow-sm
                          hover:bg-emerald-50/60 dark:hover:bg-emerald-400/20
