@@ -6,13 +6,13 @@ export default function ContactPage() {
       <div className="container">
         {/* Intro */}
         <header className="mb-8 md:mb-12">
-          <p className="uppercase tracking-wider text-slate-500 dark:text-slate-400">
+          <p className="font-display text-center uppercase tracking-wider text-slate-500 dark:text-slate-400">
             Get in touch
           </p>
-          <h1 className="font-display text-4xl md:text-5xl font-extrabold mt-1">
+          <h1 className="font-display text-center text-4xl md:text-5xl font-extrabold mt-1 dark:text-slate-300">
             Contact Me
-          </h1>
-          <p className="mt-3 text-slate-600 dark:text-slate-300">
+          </h1> <br/>
+          <p className="font-display text-center mt-3 text-slate-600 dark:text-slate-300">
             Have a project or question? Send a message—I usually reply within 24–48 hours.
           </p>
         </header>

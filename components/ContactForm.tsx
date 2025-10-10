@@ -30,7 +30,7 @@ export default function ContactForm() {
       action="#"
       method="post"
       onSubmit={onSubmit}
-      className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm dark:border-gray-800 dark:bg-gray-900"
+      className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm dark:border-gray-800 dark:bg-gray-800"
     >
       <h2 className="font-display text-2xl tracking-[0.2em] text-slate-900 dark:text-slate-100 text-center">
         CONTACT FORM

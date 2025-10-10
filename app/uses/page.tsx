@@ -8,17 +8,18 @@ export const metadata: Metadata = {
 export default function Uses() {
   return (
     <section>
-      <header className="mb-10">
-        <h1 className="font-display text-4xl md:text-5xl font-extrabold tracking-tight">
+      <header className="mb-10 text-center">
+        <h1 className="font-display text-4xl md:text-5xl font-extrabold dark:text-slate-300 tracking-tight">
           What I Use
-        </h1>
-        <p className="mt-3 text-base text-slate-600 dark:text-slate-300">
+        </h1> <br/>
+        <p className="font-display mt-3 text-base text-slate-600 dark:text-slate-300 max-w-2xl mx-auto">
           A living list of the hardware, software, and everyday tools behind my work.
         </p>
       </header>
+      <br/>
 
       <div className="grid gap-6 md:grid-cols-2">
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm">
+        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white  dark:bg-gray-800 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">💻 Hardware</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Daily drivers on my desk.</p>
           <ul className="mt-4 space-y-3">
@@ -61,7 +62,7 @@ export default function Uses() {
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm">
+        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-800 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">⚙️ Software</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Core apps and setup.</p>
           <ul className="mt-4 space-y-3">
@@ -82,7 +83,7 @@ export default function Uses() {
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm">
+        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-800 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">🎧 Everyday</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Productivity and rituals.</p>
           <ul className="mt-4 space-y-3">
@@ -103,7 +104,7 @@ export default function Uses() {
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 p-6 shadow-sm">
+        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-800 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">🛠️ Dev Environment</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Bits that make local dev smooth.</p>
           <ul className="mt-4 space-y-3">

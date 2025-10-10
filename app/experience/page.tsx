@@ -16,7 +16,7 @@ export default function ExperiencePage() {
 
   return (
     <section>
-      <p className="text-center uppercase tracking-wider text-sm text-slate-500 dark:text-slate-400">Explore My</p>
+      <p className="font-display text-center uppercase tracking-wider text-sm text-slate-500 dark:text-slate-400">Explore My</p>
       <h1 className="font-display text-4xl md:text-5xl font-extrabold text-center mt-1">Experience</h1>
 
       <div className="mt-10 grid md:grid-cols-2 gap-6">
@@ -24,7 +24,7 @@ export default function ExperiencePage() {
           <div
             key={i}
             className="rounded-[2rem] border border-gray-200 dark:border-gray-800 shadow-sm p-8
-                       bg-white dark:bg-gray-900"
+                       bg-white dark:bg-gray-800"
           >
             <h2 className="font-display text-2xl text-center mb-6">
               {i === 0 ? "Software Engineering" : "Other Skills"}
