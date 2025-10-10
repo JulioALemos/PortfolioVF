@@ -3,8 +3,7 @@ import Image from "next/image";
 export default function HomePage() {
   return (
     <section className="min-h-[calc(100dvh-250px)] flex items-center">
-      <h1>ola</h1>
-
+      
       <div className="container">
         <div className="grid items-center md:grid-cols-2 md:justify-items-center gap-12 md:gap-20">
           {/* LEFT: photo column with fixed width at md+ */}
