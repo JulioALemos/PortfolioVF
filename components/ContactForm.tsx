@@ -30,7 +30,7 @@ export default function ContactForm() {
       action="#"
       method="post"
       onSubmit={onSubmit}
-      className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm dark:border-gray-800 dark:bg-gray-800"
+      className="rounded-2xl border border-slate-200 bg-slate-100 p-6 md:p-8 shadow-sm dark:border-gray-800 dark:bg-gray-800"
     >
       <h2 className="font-display text-2xl tracking-[0.2em] text-slate-900 dark:text-slate-100 text-center">
         CONTACT FORM
@@ -48,7 +48,7 @@ export default function ContactForm() {
             type="text"
             required
             autoComplete="name"
-            className="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 outline-none focus-visible:ring-2 focus-visible:ring-slate-200 focus-visible:border-slate-300 dark:border-gray-700 dark:bg-gray-950 dark:focus-visible:ring-gray-800"
+            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 outline-none focus-visible:ring-2 focus-visible:ring-slate-200 focus-visible:border-slate-300 dark:border-gray-700 dark:bg-gray-950 dark:focus-visible:ring-gray-800"
           />
         </div>
         <div className="space-y-1.5">
@@ -61,7 +61,7 @@ export default function ContactForm() {
             type="email"
             required
             autoComplete="email"
-            className="w-full rounded-xl border border-slate-200 bg-white px-4 py-2.5 outline-none focus-visible:ring-2 focus-visible:ring-slate-200 focus-visible:border-slate-300 dark:border-gray-700 dark:bg-gray-950 dark:focus-visible:ring-gray-800"
+            className="w-full rounded-xl border border-slate-200 bg-slate-50 px-4 py-2.5 outline-none focus-visible:ring-2 focus-visible:ring-slate-200 focus-visible:border-slate-300 dark:border-gray-700 dark:bg-gray-950 dark:focus-visible:ring-gray-800"
           />
         </div>
       </div>
@@ -75,7 +75,7 @@ export default function ContactForm() {
           {categories.map((label) => (
             <label
               key={label}
-              className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white px-3.5 py-2 hover:bg-slate-50 cursor-pointer dark:border-gray-700 dark:bg-gray-950 dark:hover:bg-gray-900"
+              className="flex items-center gap-3 rounded-xl border border-slate-200 bg-slate-50 px-3.5 py-2 hover:bg-slate-100 cursor-pointer dark:border-gray-700 dark:bg-gray-950 dark:hover:bg-gray-900"
             >
               <input
                 type="radio"
@@ -101,7 +101,7 @@ export default function ContactForm() {
           rows={6}
           maxLength={500}
           required
-          className="w-full resize-y rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none focus-visible:ring-2 focus-visible:ring-slate-200 focus-visible:border-slate-300 dark:border-gray-700 dark:bg-gray-950 dark:focus-visible:ring-gray-800"
+          className="w-full resize-y rounded-xl border border-slate-200 bg-slate-50 px-4 py-3 outline-none focus-visible:ring-2 focus-visible:ring-slate-200 focus-visible:border-slate-300 dark:border-gray-700 dark:bg-gray-950 dark:focus-visible:ring-gray-800"
         />
         <p className="text-xs text-slate-500 dark:text-slate-400">Max 500 characters.</p>
       </div>

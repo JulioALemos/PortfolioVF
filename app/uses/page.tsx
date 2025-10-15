@@ -18,8 +18,8 @@ export default function Uses() {
       </header>
       <br/>
 
-      <div className="grid gap-6 md:grid-cols-2">
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white  dark:bg-gray-800 p-6 shadow-sm">
+      <div className="grid gap-6 md:gap-8 md:grid-cols-2">
+        <section className="rounded-2xl border border-green-200 bg-green-50 dark:border-green-700 dark:bg-green-900/40 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">💻 Hardware</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Daily drivers on my desk.</p>
           <ul className="mt-4 space-y-3">
@@ -62,7 +62,7 @@ export default function Uses() {
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-800 p-6 shadow-sm">
+        <section className="rounded-2xl border border-green-200 bg-green-50 dark:border-green-700 dark:bg-green-900/40 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">⚙️ Software</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Core apps and setup.</p>
           <ul className="mt-4 space-y-3">
@@ -83,7 +83,7 @@ export default function Uses() {
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-800 p-6 shadow-sm">
+        <section className="rounded-2xl border border-green-200 bg-green-50 dark:border-green-700 dark:bg-green-900/40 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">🎧 Everyday</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Productivity and rituals.</p>
           <ul className="mt-4 space-y-3">
@@ -104,7 +104,7 @@ export default function Uses() {
           </ul>
         </section>
 
-        <section className="rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-800 p-6 shadow-sm">
+        <section className="rounded-2xl border border-green-200 bg-green-50 dark:border-green-700 dark:bg-green-900/40 p-6 shadow-sm">
           <h2 className="text-xl font-semibold">🛠️ Dev Environment</h2>
           <p className="mt-2 text-sm text-slate-600 dark:text-slate-300">Bits that make local dev smooth.</p>
           <ul className="mt-4 space-y-3">

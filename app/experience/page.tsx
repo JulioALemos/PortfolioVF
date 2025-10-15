@@ -16,16 +16,16 @@ export default function ExperiencePage() {
 
   return (
     <section>
-      <p className="font-display text-center uppercase tracking-wider text-sm text-slate-500 dark:text-slate-400">Explore My</p>
-      <h1 className="font-display text-4xl md:text-5xl font-extrabold text-center mt-1">Experience</h1>
+      <br/><p className="font-display text-center uppercase tracking-wider text-sm text-slate-500 dark:text-slate-400">Explore My</p><br/>
+      <h1 className="font-display text-4xl md:text-5xl font-extrabold text-center mt-1">Experience</h1><br/>
 
       <div className="mt-10 grid md:grid-cols-2 gap-6">
         {[left, right].map((group, i) => (
           <div
             key={i}
-            className="rounded-[2rem] border border-gray-200 dark:border-gray-800 shadow-sm p-8
-                       bg-white dark:bg-gray-800"
-          >
+            className="rounded-[2rem] border border-sky-200 shadow-sm p-8
+             bg-sky-50 dark:bg-sky-900/60 dark:border-sky-700"
+            >
             <h2 className="font-display text-2xl text-center mb-6">
               {i === 0 ? "Software Engineering" : "Other Skills"}
             </h2>

@@ -9,7 +9,7 @@ export default function ContactPage() {
           <p className="font-display text-center uppercase tracking-wider text-slate-500 dark:text-slate-400">
             Get in touch
           </p>
-          <h1 className="font-display text-center text-4xl md:text-5xl font-extrabold mt-1 dark:text-slate-300">
+          <h1 className="font-display text-center text-4xl md:text-5xl font-extrabold mt-1 text-slate-600 dark:text-gray-300">
             Contact Me
           </h1> <br/>
           <p className="font-display text-center mt-3 text-slate-600 dark:text-slate-300">
@@ -23,7 +23,7 @@ export default function ContactPage() {
           <ContactForm />
 
           {/* Right: direct contact card */}
-          <aside className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm
+          <aside className="rounded-2xl border border-slate-200 bg-slate-100 p-6 shadow-sm
                             dark:border-gray-800 dark:bg-gray-900">
             <h2 className="font-semibold text-lg">Direct contact</h2>
             <ul className="mt-4 space-y-3 text-slate-700 dark:text-slate-300">
